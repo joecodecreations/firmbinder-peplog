@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peplog.firmbinder.com/sitemap.xml

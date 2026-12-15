@@ -1,0 +1,22 @@
+# PepLog — Private GLP-1 & Peptide Logger
+
+> 100% local-first on-device GLP-1 & peptide dose tracker with injection-site rotation map, pharmacokinetic half-life decay curve, vial reconstitution syringe visualizer, weight/side-effect correlation, and doctor-visit PDF summary.
+
+Publisher: Firmbinder LLC (https://firmbinder.com) | Support: support@firmbinder.com
+Architecture: 100% local-first on-device storage (zero cloud uploads).
+
+## Core Pages
+- Home: https://peplog.firmbinder.com/
+- Interactive Local Workspace: https://peplog.firmbinder.com/app/
+- Pricing: https://peplog.firmbinder.com/pricing/
+- Privacy Policy: https://peplog.firmbinder.com/privacy/
+- Terms of Service: https://peplog.firmbinder.com/terms/
+- Support: https://peplog.firmbinder.com/support/
+
+## Guides
+- https://peplog.firmbinder.com/guides/glp1-half-life-calculator-semaglutide-tirzepatide/
+- https://peplog.firmbinder.com/guides/peptide-reconstitution-chart-mg-ml-units/
+- https://peplog.firmbinder.com/guides/glp1-injection-site-rotation-guide/
+- https://peplog.firmbinder.com/guides/private-offline-glp1-tracker-no-cloud/
+- https://peplog.firmbinder.com/guides/tracking-glp1-side-effects-titration-log/
+- https://peplog.firmbinder.com/guides/doctor-visit-glp1-summary-pdf-checklist/
